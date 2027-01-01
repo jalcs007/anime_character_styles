@@ -1,0 +1,5 @@
+name: "anime_character_styles"
+title: "动漫人物风格"
+description: "用户记录的七种动漫人物风格：80年代赛璐璐、2000年代数字动画、剧场版手绘、少年战斗、TV清爽线稿、仙侠玄幻、Q版喜剧。生成或改动漫人物图时按编号套用。"
+category: "Work and knowledge"
+include_in_prompt: true
